@@ -1,0 +1,65 @@
+.dashboard {
+    margin-top: 7px;
+    padding: 10px;
+    border-radius: 10px;
+    height: 88vh;
+}
+
+.heading {
+    font-size: 30px !important;
+    padding: 14px;
+    color: #3F51B5;
+}
+
+.loader {
+    width: 75vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.studentcard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 10px;
+    
+}
+
+.studentcard:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.studentcard .studentdetails {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.studentcard .studentdetails .name {
+    font-size: 19px !important;
+}
+
+.studentcard .studentdetails .contact {
+    font-size: 13px !important;
+}
+
+.openicon {
+    font-size: 22px !important;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.norecord {
+    padding: 24px;
+    width: 78vw;
+    display: flex;
+    justify-content: center;
+    color: red;
+}

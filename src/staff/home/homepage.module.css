@@ -1,0 +1,9 @@
+.homepage {
+    display: flex;
+    height: 100vh;
+    /* width: 100vw; */
+}
+
+.homeContainer{
+    width: 81.5%;
+}

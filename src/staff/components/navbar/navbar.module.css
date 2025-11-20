@@ -1,0 +1,35 @@
+.navbar {
+    width: 100%;
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80px;
+    margin-top: 10px;
+}
+
+.navicons {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 10px;
+}
+
+.logout {
+    padding: 10px;
+    width: 136px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background-color: rgb(246, 246, 255);
+    color: red;
+    transition: 0.3s ease-in-out;
+}
+
+.pointericon{
+    cursor: pointer;
+}

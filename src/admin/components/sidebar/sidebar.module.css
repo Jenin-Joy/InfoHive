@@ -1,0 +1,74 @@
+.sidebar {
+    width: 17vw;
+    height: 98vh;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.sheading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 10px;
+    height: 100px;
+}
+
+.sheading img {
+    width: 210px;
+    padding: 10px;
+
+}
+
+.loggedadmin {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+}
+
+.details {
+    display: flex;
+    gap: 1rem;
+    height: 55px;
+    align-items: center;
+    padding-left: 16px;
+}
+
+.name {
+    font-size: 18px !important;
+}
+
+.desc {
+    font-size: 15px !important;
+    color: gray;
+}
+
+.subheading {
+    color: gray;
+    padding: 12px;
+}
+
+.links {
+    text-decoration: none;
+}
+
+.link {
+    padding: 12px;
+    margin: 0 13px 0 13px;
+}
+
+.link:hover {
+    background-color: rgb(246, 246, 255);
+}
+
+.link {
+    font-size: 18px;
+}
+
+.active {
+    background-color: #0a57cace !important;
+    color: white !important;
+}
+
+.active:hover {
+    background-color: #0a57caea !important;
+}

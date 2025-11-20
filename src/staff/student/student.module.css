@@ -1,0 +1,72 @@
+.studentlists {
+    margin-top: 7px;
+    padding: 10px;
+    border-radius: 10px;
+    height: 88vh;
+}
+
+.heading {
+    font-size: 30px !important;
+    padding: 14px;
+    color: #3F51B5;
+}
+
+.student{
+    border-bottom: 1px solid #3936ff6b;;
+    border-radius: 10px;
+    width: fit-content;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.norecord {
+    color:red !important;
+}
+
+.downloadlink:hover {
+    transition: 0.3s ease-in-out;
+    color: rgb(17, 0, 255);
+}
+
+.loader {
+    width: 75vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.studentdetails {
+        padding: 13px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nn {
+        display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.downloadlink:hover {
+    transition: 0.3s ease-in-out;
+    color: rgb(17, 0, 255);
+}
+
+.deletelink:hover {
+    transition: 0.3s ease-in-out;
+    color: red;
+}
+
+.addicon {
+    font-size: 30px;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70px;
+}

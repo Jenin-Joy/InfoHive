@@ -1,0 +1,352 @@
+.login_containers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.logcon {
+    height: 128px;
+    width: 128px;
+}
+
+.login_table {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.108);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    height: fit-content;
+    padding: 20px;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.login_table input {
+    width: 370px;
+}
+
+.login_table td {
+    padding: 20px;
+}
+
+.thead {
+    font-size: 24px;
+    display: flex;
+    width: 98%;
+    padding-left: 15px;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.thead span {
+    font-size: 20px;
+}
+
+.hand:hover {
+    color: rgb(35, 49, 172);
+    transform: scale(1.3);
+    animation: wave 0.7s ease-in-out;
+    cursor: pointer;
+}
+
+@keyframes wave {
+    0% {
+        rotate: calc(0deg);
+    }
+
+    25% {
+        rotate: calc(-60deg);
+    }
+
+    50% {
+        rotate: calc(20deg);
+    }
+
+    100% {
+        rotate: calc(0deg);
+    }
+}
+
+.card {
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    margin-top: 121px;
+    /* box-shadow: 0px 0 35px 5px rgba(0, 0, 0, 0.1); */
+}
+
+.login_table button {
+    width: 401px;
+    padding: 10px;
+}
+
+.logo {
+    position: absolute;
+    top: 50px;
+    left: 1500px
+}
+
+.logo img {
+    width: 170px;
+    height: 50px;
+    /* animation: float 4s ease-in-out infinite, shadowPulse 4s ease-in-out infinite; */
+
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes shadowPulse {
+
+    0%,
+    100% {
+        filter: drop-shadow(0 0px 8px rgba(0, 0, 0, 0.2));
+    }
+
+    50% {
+        filter: drop-shadow(0 0px 16px rgba(0, 0, 0, 0.538));
+    }
+}
+
+.welcomeContainer {
+    position: absolute;
+    text-align: center;
+    padding: 40px 20px;
+    color: #04142C;
+    font-family: 'Poppins', sans-serif;
+}
+
+.welcomeContainer img {
+    animation: float 4s ease-in-out infinite, shadowPulse 4s ease-in-out infinite;
+    width: 350px;
+    height: 100px;
+}
+
+.welcomeContainer h1 {
+    font-family: 'Playfair Display', 'Cormorant Garamond', 'Georgia', serif;
+    font-weight: 700;
+    color: #05388b;
+}
+
+.welcomeContainer h1 span {
+    color: rgb(163, 234, 255);
+}
+
+.welcomeContainer p {
+    font-size: 18px;
+    color: rgb(120, 180, 210);
+    margin-top: 10px;
+}
+
+.mainContent {
+    height: 510px;
+    width: 700px;
+    display: flex;
+    padding-top: 103px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.pythonimg {
+    animation: pythonanimi 4s ease-in-out infinite;
+}
+
+.imgicon:hover{
+    transform: translateY(-15px);
+    transition: all 0.3s ease-in-out;
+}
+
+.aiimg {
+    animation: ai 4s ease-in-out infinite;
+}
+
+@keyframes ai {
+    0% {
+        transform: rotate(0deg);
+        filter: grayscale(100%);
+    }
+
+    100% {
+        transform: rotate(360deg);
+        filter: saturate(100%);
+    }
+}
+
+@keyframes pythonanimi {
+    0% {
+        transform: rotate(0deg);
+        filter: grayscale(100%);
+    }
+
+    50% {
+        transform: rotate(360deg);
+        filter: grayscale(50%);
+    }
+
+    100% {
+        transform: rotate(0deg);
+        filter: saturate(100%);
+    }
+}
+
+.icons {
+    display: flex;
+    width: 460px;
+    justify-content: space-between;
+    margin-top: 160px;
+    background-color: #ffffff00;
+    padding: 10px 20px 10px 20px;
+    border-radius: 39px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 33px 0px #00000024;
+    backdrop-filter: blur(9px);
+    width: 680px;
+}
+
+.icons .ico {
+    width: 50px;
+    filter: grayscale(100%);
+    animation: colours 4s ease-in-out infinite;
+}
+
+.icons .ico:hover {
+    transform: translateY(-15px);
+    transition: all 0.3s ease-in-out;
+}
+
+@keyframes colours {
+    0% {
+        filter: grayscale(100%);
+    }
+
+    25% {
+        filter: grayscale(75%);
+    }
+
+    50% {
+        filter: grayscale(50%);
+    }
+
+    75% {
+        filter: grayscale(25%);
+    }
+
+    100% {
+        filter: saturate(100%);
+    }
+}
+
+.haiicon {
+    position: absolute;
+    top: 150px;
+    left: 50px;
+}
+
+.div1 {
+    z-index: -1;
+    top: -150px;
+    left: -150px;
+    height: 550px;
+    width: 550px;
+    background-color: #b3f9ff;
+    position: absolute;
+    border-radius: 50%;
+    animation: float 4s ease-in-out infinite;
+}
+
+.div2 {
+    z-index: -1;
+    background-color: #9ce4ffba;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    position: absolute;
+    top: -40px;
+    left: 1070px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.div3 {
+    z-index: -1;
+    background-color: #82f0ffd1;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    position: absolute;
+    top: 320px;
+    animation: float 4s ease-in-out infinite;
+    left: 240px;
+}
+
+.div4 {
+    z-index: -1;
+    background-color: #00fdff3b;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    position: absolute;
+    top: 560px;
+    left: 30px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.div5 {
+    z-index: -1;
+    background-color: #00fdff3b;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    position: absolute;
+    top: 149px;
+    left: 560px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.div6 {
+    z-index: -1;
+    background-color: #00fdff3b;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    position: absolute;
+    top: 389px;
+    animation: float 4s ease-in-out infinite;
+    left: 930px;
+}
+
+.div7 {
+    z-index: -1;
+    background-color: #00fdff3b;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    position: absolute;
+    animation: float 4s ease-in-out infinite;
+    top: 459px;
+    left: 1300px;
+}
+
+.div8 {
+    z-index: -1;
+    background-color: #00fdff3b;
+    width: 169px;
+    height: 169px;
+    border-radius: 50%;
+    position: absolute;
+    animation: _float_12tn4_1 4s ease-in-out infinite;
+    top: 659px;
+    left: 700px;
+}
